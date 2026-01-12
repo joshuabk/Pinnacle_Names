@@ -3,7 +3,6 @@ from django.shortcuts import render
 from django.shortcuts import render
 
 # Create your views here.
-
 from django.shortcuts import render, redirect
 
 import pydicom as pyd
@@ -24,14 +23,16 @@ def Import(request):
     print(request.method)
     if request.method  == 'POST':
         #form = SaveFileForm(request.POST, request.FILES)
+        print("attempting to upload")
         tarFileFolder = request.FILES.getlist('tarFileFolder')
         pathOut = 'C:\\Pinnacle'
-        empty_parentFolder(pathOut)
+        #empty_parentFolder(pathOut)
         totalNamesList = []
+        print("file uploaded")
         csvList = []
         for tar in tarFileFolder:
 
-            empty_parentFolder(pathOut)
+            #empty_parentFolder(pathOut)
             #print(tarFile)
             print('it has been submitted')
             #PtName = str(plan.PatientName)
