@@ -1,0 +1,25 @@
+{% extends 'base.html'%}
+
+
+{% block content%}
+
+<div class="jumbotron">
+
+    <h3 class="display-5">Lists of Patients in Files</h3>
+      
+</div>
+
+
+<h2>Patient Names</h2>
+
+<ul>
+    {% for name in Names %}
+
+        <li>{{ name }}</li>
+    
+    {% endfor %}
+</ul>
+
+
+
+{% endblock%}
